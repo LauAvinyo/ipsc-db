@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+requests
+typer[all]
+rich
+biopython
+matplotlib
+numpy
+pymsaviz
+
